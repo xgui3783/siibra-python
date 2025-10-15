@@ -84,5 +84,4 @@ class LFP(tabular.Tabular, configuration_folder="features/tabular/lfp", category
             return fig
 
         if backend == "plotly":
-            pyfig = py.tools.mpl_to_plotly(fig)
-            return py.offline.plot(pyfig)
+            return py.tools.mpl_to_plotly(fig)

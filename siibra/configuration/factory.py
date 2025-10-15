@@ -536,7 +536,8 @@ class Factory:
                        "No desc yet",
                        "lfp",
                        cls.extract_anchor(spec),
-                       None)
+                       None,
+                       [])
 
     @classmethod
     def from_json(cls, spec: dict):
